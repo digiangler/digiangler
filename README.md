@@ -233,11 +233,11 @@
 ### 🍣 note
 
 <!-- NOTE:START -->
+- [【フリーランスの◯◯◯】フリーランスの仕事納め](https://note.com/digiangler777/n/n4f6ccc143b5e)
+- [【週末エッセイ】深煎りの豆を選んだ土曜 —— 好みは、季節のほうが先に変えていく](https://note.com/digiangler777/n/n601e78dc2871)
 - [【伝える技術】年の終わりに届いた問い](https://note.com/digiangler777/n/nec54c2f50aae)
 - [【お金と数字】来年の売上の見通し](https://note.com/digiangler777/n/n75f18bc29b13)
 - [【配布】納品・検収・請求を1行で閉じる](https://note.com/digiangler777/n/nb63d9b1208b6)
-- [【コード哲学エッセイ】ルールは「お願い」で、フックは「約束」だ —— AIに頼むことと守らせることを分ける](https://note.com/digiangler777/n/n0fc13d9e3745)
-- [ひとりで仕事をしていると、意外と「仕事以外」に時間を取られる](https://note.com/digiangler777/n/n5a6f31f84208)
 <!-- NOTE:END -->
 
 ### 🍣 Qiita
