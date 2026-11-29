@@ -233,11 +233,11 @@
 ### 🍣 note
 
 <!-- NOTE:START -->
+- [【思索】11月を振り返って](https://note.com/digiangler777/n/nd72a263cc12d)
+- [【週初エッセイ】ブラックフライデーの翌々日、カートに残ったもの —— 買うかどうかは月曜に決める](https://note.com/digiangler777/n/n8e1eda4bab28)
+- [【マネタイズ戦略】3人を10人へ育てる実験ログ](https://note.com/digiangler777/n/n49fa08856128)
 - [【フリーランスの◯◯◯】フリーランスの仕事納め](https://note.com/digiangler777/n/n4f6ccc143b5e)
 - [【週末エッセイ】深煎りの豆を選んだ土曜 —— 好みは、季節のほうが先に変えていく](https://note.com/digiangler777/n/n601e78dc2871)
-- [【伝える技術】年の終わりに届いた問い](https://note.com/digiangler777/n/nec54c2f50aae)
-- [【お金と数字】来年の売上の見通し](https://note.com/digiangler777/n/n75f18bc29b13)
-- [【配布】納品・検収・請求を1行で閉じる](https://note.com/digiangler777/n/nb63d9b1208b6)
 <!-- NOTE:END -->
 
 ### 🍣 Qiita
