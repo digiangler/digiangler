@@ -233,11 +233,11 @@
 ### 🍣 note
 
 <!-- NOTE:START -->
+- [【技術判断】Vaultの5分割を「動かさない」で止める判断](https://note.com/digiangler777/n/n9351a63505a6)
 - [【目標設定】12月、僕が新しく始めたい3つのこと](https://note.com/digiangler777/n/n4c77005745e8)
 - [【思索】11月を振り返って](https://note.com/digiangler777/n/nd72a263cc12d)
 - [【週初エッセイ】ブラックフライデーの翌々日、カートに残ったもの —— 買うかどうかは月曜に決める](https://note.com/digiangler777/n/n8e1eda4bab28)
 - [【マネタイズ戦略】3人を10人へ育てる実験ログ](https://note.com/digiangler777/n/n49fa08856128)
-- [【フリーランスの◯◯◯】フリーランスの仕事納め](https://note.com/digiangler777/n/n4f6ccc143b5e)
 <!-- NOTE:END -->
 
 ### 🍣 Qiita
