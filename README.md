@@ -233,11 +233,11 @@
 ### 🍣 note
 
 <!-- NOTE:START -->
+- [【お金と数字】年末の確定申告・前準備チェック](https://note.com/digiangler777/n/nf20521ede9f1)
+- [【配布】年次レビュー準備シート](https://note.com/digiangler777/n/nd19894b94d85)
+- [【コード哲学エッセイ】ルールには賞味期限がある —— AIの精度が上がるたびに、僕の過去の指示が足かせになる](https://note.com/digiangler777/n/n0c5c5aff510d)
 - [【技術判断】Vaultの5分割を「動かさない」で止める判断](https://note.com/digiangler777/n/n9351a63505a6)
 - [【目標設定】12月、僕が新しく始めたい3つのこと](https://note.com/digiangler777/n/n4c77005745e8)
-- [【思索】11月を振り返って](https://note.com/digiangler777/n/nd72a263cc12d)
-- [【週初エッセイ】ブラックフライデーの翌々日、カートに残ったもの —— 買うかどうかは月曜に決める](https://note.com/digiangler777/n/n8e1eda4bab28)
-- [【マネタイズ戦略】3人を10人へ育てる実験ログ](https://note.com/digiangler777/n/n49fa08856128)
 <!-- NOTE:END -->
 
 ### 🍣 Qiita
