@@ -233,11 +233,11 @@
 ### 🍣 note
 
 <!-- NOTE:START -->
+- [【伝える技術】「間に合わないかも」を先に伝える1通](https://note.com/digiangler777/n/ncb4f30186133)
 - [【お金と数字】年末の確定申告・前準備チェック](https://note.com/digiangler777/n/nf20521ede9f1)
 - [【配布】年次レビュー準備シート](https://note.com/digiangler777/n/nd19894b94d85)
 - [【コード哲学エッセイ】ルールには賞味期限がある —— AIの精度が上がるたびに、僕の過去の指示が足かせになる](https://note.com/digiangler777/n/n0c5c5aff510d)
 - [【技術判断】Vaultの5分割を「動かさない」で止める判断](https://note.com/digiangler777/n/n9351a63505a6)
-- [【目標設定】12月、僕が新しく始めたい3つのこと](https://note.com/digiangler777/n/n4c77005745e8)
 <!-- NOTE:END -->
 
 ### 🍣 Qiita
