@@ -233,11 +233,11 @@
 ### 🍣 note
 
 <!-- NOTE:START -->
+- [【仕組み化】人生理念と中長期計画を、日々のタスクへ繋ぐ仕組み](https://note.com/digiangler777/n/n039a5aae1a10)
 - [【現場ファイル】終わったはずの仕事で残件が戻ってきた場面](https://note.com/digiangler777/n/n8911c1432521)
 - [【週末エッセイ】冬になると、なぜか同じ本を僕は棚から抜いてしまう —— 結末を知っている物語に会いに行く日曜](https://note.com/digiangler777/n/n5777402e3cc5)
 - [【AIと知識基盤】メモ置き場をやめた日](https://note.com/digiangler777/n/n920da1561cec)
 - [【伝える技術】「間に合わないかも」を先に伝える1通](https://note.com/digiangler777/n/ncb4f30186133)
-- [【お金と数字】年末の確定申告・前準備チェック](https://note.com/digiangler777/n/nf20521ede9f1)
 <!-- NOTE:END -->
 
 ### 🍣 Qiita
