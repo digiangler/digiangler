@@ -233,11 +233,11 @@
 ### 🍣 note
 
 <!-- NOTE:START -->
+- [Obsidianのフォルダが増えすぎて迷う人へ｜Vaultを5つに絞った設計【AIと知識基盤】](https://note.com/digiangler777/n/nd83a56c7cdf6)
 - [【伝える技術】来年の稼働条件を年末にすり合わせる1通](https://note.com/digiangler777/n/nafa78c0dfb2e)
 - [【お金と数字】今年の売上と稼働を1枚の表で振り返る](https://note.com/digiangler777/n/ne2ef622a73d6)
 - [【コード哲学エッセイ】正解のデータベースは存在しない —— 『データ指向アプリケーションデザイン』をトレードオフを引き受ける僕の側から読む](https://note.com/digiangler777/n/n00cec8e79e17)
 - [【配布】確定申告・年内チェックリスト](https://note.com/digiangler777/n/nb49068c84ebd)
-- [【技術判断】複数のパーソナルAIエージェントを役割で分ける基準](https://note.com/digiangler777/n/n0e1457426229)
 <!-- NOTE:END -->
 
 ### 🍣 Qiita
