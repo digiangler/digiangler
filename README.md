@@ -233,11 +233,11 @@
 ### 🍣 note
 
 <!-- NOTE:START -->
+- [来年の固定費と自己投資の上限を決める【お金と数字】](https://note.com/digiangler777/n/n8c3c297607d3)
 - [2027年の目標カスケードシート【配布】](https://note.com/digiangler777/n/n6ca9e165a7a4)
 - [【コード哲学エッセイ】検索できることは、覚えていることとは違う —— パーソナルナレッジベースに預けていい記憶と、手元に残す感覚](https://note.com/digiangler777/n/naa3cf3e9e280)
 - [パーソナルAIエージェントに任せる範囲と、人間が握る線【技術判断】](https://note.com/digiangler777/n/n5a6786ea19c8)
 - [月曜始まり・日曜終わりで回すタスク管理【仕組み化】](https://note.com/digiangler777/n/n66d7164c4292)
-- [請求と入金のズレに、確定申告の手前で気づいた場面【現場ファイル】](https://note.com/digiangler777/n/n04c8b03667b5)
 <!-- NOTE:END -->
 
 ### 🍣 Qiita
