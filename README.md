@@ -233,11 +233,11 @@
 ### 🍣 note
 
 <!-- NOTE:START -->
+- [AIエージェント運用の1年総括【AIと知識基盤】](https://note.com/digiangler777/n/n178fd34eddd2)
 - [「よいお年を」のあとに添える1行【伝える技術】](https://note.com/digiangler777/n/n01a161bc4a8f)
 - [来年の固定費と自己投資の上限を決める【お金と数字】](https://note.com/digiangler777/n/n8c3c297607d3)
 - [2027年の目標カスケードシート【配布】](https://note.com/digiangler777/n/n6ca9e165a7a4)
 - [【コード哲学エッセイ】検索できることは、覚えていることとは違う —— パーソナルナレッジベースに預けていい記憶と、手元に残す感覚](https://note.com/digiangler777/n/naa3cf3e9e280)
-- [パーソナルAIエージェントに任せる範囲と、人間が握る線【技術判断】](https://note.com/digiangler777/n/n5a6786ea19c8)
 <!-- NOTE:END -->
 
 ### 🍣 Qiita
