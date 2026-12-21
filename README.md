@@ -233,11 +233,11 @@
 ### 🍣 note
 
 <!-- NOTE:START -->
+- [Dailyを読み返さず年次レビューを半日で終える4ステップ｜1年のログを畳む手順【仕組み化】](https://note.com/digiangler777/n/n72a2287a795f)
 - [年末に「延期する」を先に決めた場面【現場ファイル】](https://note.com/digiangler777/n/ndb5c135895a4)
 - [年越しそばをいつ食べるかで、家の記憶がよみがえる —— どの家にもある小さなこだわり【週末エッセイ】](https://note.com/digiangler777/n/nb3e43bfab256)
 - [AIエージェント運用で残した仕組み3つ・手放した自動化3つ｜1年総括【AIと知識基盤】](https://note.com/digiangler777/n/n178fd34eddd2)
 - [年明けに忘れられない年末挨拶｜「よいお年を」のあとに添える1行【伝える技術】](https://note.com/digiangler777/n/n01a161bc4a8f)
-- [来年の固定費と自己投資の上限を決める【お金と数字】](https://note.com/digiangler777/n/n8c3c297607d3)
 <!-- NOTE:END -->
 
 ### 🍣 Qiita
