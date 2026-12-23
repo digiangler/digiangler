@@ -233,11 +233,11 @@
 ### 🍣 note
 
 <!-- NOTE:START -->
+- [仕事始めの朝に迷わない「最初の1週間」設計シート｜年内20分で埋めるMarkdown雛形【配布】](https://note.com/digiangler777/n/n45df71545264)
+- [AIに伝わる言葉は、だいたい人間にも伝わる —— コンテキストを渡すことは、前提を言葉にすること【コード哲学エッセイ】](https://note.com/digiangler777/n/n1501be7b7e53)
 - [技術を捨てずに整理する年末棚卸しの4基準｜「主力」と「保守だけ」に分ける技術選定【技術判断】](https://note.com/digiangler777/n/n5e7bf2ef7eab)
 - [Dailyを読み返さず年次レビューを半日で終える4ステップ｜1年のログを畳む手順【仕組み化】](https://note.com/digiangler777/n/n72a2287a795f)
 - [年末に「延期する」を先に決めた場面【現場ファイル】](https://note.com/digiangler777/n/ndb5c135895a4)
-- [年越しそばをいつ食べるかで、家の記憶がよみがえる —— どの家にもある小さなこだわり【週末エッセイ】](https://note.com/digiangler777/n/nb3e43bfab256)
-- [AIエージェント運用で残した仕組み3つ・手放した自動化3つ｜1年総括【AIと知識基盤】](https://note.com/digiangler777/n/n178fd34eddd2)
 <!-- NOTE:END -->
 
 ### 🍣 Qiita
