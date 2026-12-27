@@ -233,11 +233,11 @@
 ### 🍣 note
 
 <!-- NOTE:START -->
+- [仕事納めに残件をゼロにしない判断｜年またぎ案件を1月へ渡す4つの状態と引き継ぎメモ【現場ファイル】](https://note.com/digiangler777/n/nc1327129f774)
+- [クリスマス翌朝、もうお正月の街に笑う｜急かされず年の瀬の静けさへ入る日曜【週末エッセイ】](https://note.com/digiangler777/n/nd16251855fbe)
 - [Obsidianで人間が書くこと・AIに任せることの分け方｜2027年に育てる知識基盤の役割分担【AIと知識基盤】](https://note.com/digiangler777/n/n5e1b3aff4703)
 - [年末の遅延・条件変更・挨拶で迷わない返信の型3選｜そのまま使える文面とチェックリスト【伝える技術】](https://note.com/digiangler777/n/n180a32eb4c70)
 - [受託を急に削らず収入源を広げる4基準｜2027年の受託・発信・ストック比率の組み方【お金と数字】](https://note.com/digiangler777/n/n25e17f45b974)
-- [仕事始めの朝に迷わない「最初の1週間」設計シート｜年内20分で埋めるMarkdown雛形【配布】](https://note.com/digiangler777/n/n45df71545264)
-- [AIに伝わる言葉は、だいたい人間にも伝わる —— コンテキストを渡すことは、前提を言葉にすること【コード哲学エッセイ】](https://note.com/digiangler777/n/n1501be7b7e53)
 <!-- NOTE:END -->
 
 ### 🍣 Qiita
