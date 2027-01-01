@@ -233,11 +233,11 @@
 ### 🍣 note
 
 <!-- NOTE:START -->
+- [仕事始め前に届いた新年の挨拶への返し方｜再開日だけ添える短い文例3つとチェックリスト【伝える技術】](https://note.com/digiangler777/n/n2cefa8814787)
 - [note会員が増えない翌月に、変える施策を1つに絞る方法｜会員3人→2人の実験ログと記入シート【マネタイズ戦略】](https://note.com/digiangler777/n/n30bfd33cb078)
 - [新年の目標を増やさない、1月の計画の立て方｜12月のやり残しを期限つきの3つに絞る【目標設定】](https://note.com/digiangler777/n/n0ead75a1513e)
 - [今年習得した10のこと](https://note.com/digiangler777/n/n32644b657649)
 - [やり残しを来年の目標に言い換えない、年末の振り返り方｜12月に終えた5つと持ち越す4つ【思索】](https://note.com/digiangler777/n/nfb2ed2285779)
-- [今年の自分のコードが恥ずかしいのは、成長した証拠だ —— 12月の終わりに、過去の自分から離れる【コード哲学エッセイ】](https://note.com/digiangler777/n/na5f736ac6391)
 <!-- NOTE:END -->
 
 ### 🍣 Qiita
